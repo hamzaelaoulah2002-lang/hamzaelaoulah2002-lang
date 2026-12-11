@@ -7,12 +7,18 @@
 
 🎯 **Seeking a 2027 Final-Year Engineering Internship (PFE) in Electrical Engineering**
 
+[![Live Portfolio](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-hamzaelaoulah2002--lang.github.io-1D4ED8?style=for-the-badge)](https://hamzaelaoulah2002-lang.github.io/)
+[![CV PDF](https://img.shields.io/badge/📄_CV_PFE_2027-Google_Drive-0F172A?style=for-the-badge)](https://drive.google.com/file/d/1KJQf3a0WixXV40JHgfu7I7X1tN3GTvZK/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamza%20El--AOULA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-el-aoula-b80025253/)
 [![GitHub](https://img.shields.io/badge/GitHub-hamzaelaoulah2002--lang-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hamzaelaoulah2002-lang)
 [![Location](https://img.shields.io/badge/Location-Mohammedia%2C%20Morocco-006233?style=for-the-badge)](#)
 [![English](https://img.shields.io/badge/English-B2%20Upper%20Intermediate%20(EF%20SET)-2E7D32?style=for-the-badge)](https://cert.efset.org/en/tPZh6y)
 
 </div>
+
+> 🌐 **Interactive Engineering Portfolio Live:** **[https://hamzaelaoulah2002-lang.github.io/](https://hamzaelaoulah2002-lang.github.io/)**  
+> Explore my **GETB Ingénierie PFA** (DIALux evo 3D, AutoCAD, Caneco BT), **Zénata 1.39 MWc Smart Microgrid**, **GREENTHERM Hybrid PV**, **DC-DC Boost PCB**, **Smart Meter**, **Siemens S7-300**, and **Interactive 3D ESP32 Weather Station**.
+
 
 ---
 
@@ -25,7 +31,7 @@ My work bridges **power system engineering**, **renewable energy integration**, 
 - 🎓 Engineering Degree Student in **Electrical Engineering & Renewable Energies** — **ENSET Mohammedia**
 - 📜 **Huawei FusionSolar Certified Installer Engineer** (2026–2027) & **ISO 50001:2018** Energy Management Awareness
 - 💼 Completed engineering internships at **GETB Ingenierie**, **Greentherm**, and **SEIPIA**
-- 🔭 Currently developing my engineering portfolio and seeking a **2027 PFE internship**
+- 🔭 Interactive Engineering Portfolio live at **[hamzaelaoulah2002-lang.github.io](https://hamzaelaoulah2002-lang.github.io/)** — seeking a **2027 PFE internship**
 
 ---
 
